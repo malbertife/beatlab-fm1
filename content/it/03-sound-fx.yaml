@@ -1,0 +1,125 @@
+part: 3
+pages:
+
+- layout: opener
+  title: Suono<br>ed effetti
+  sub: Filtra, distorci, crea echi, suona al contrario. Trova il tuo suono.
+  learn:
+  - Usare 27 effetti istantanei mentre il beat suona
+  - Muovere il filtro come un DJ
+  - Aggiungere eco e riverbero
+  - Usare mute e solo e creare un drop
+
+- title: Effetti istantanei
+  lead: >-
+    Tieni premuto [btn:FX]: ogni tasto diventa un **effetto** che dura finché lo premi.
+    Quando lo lasci, tutto torna normale. Non viene registrato nulla!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: punch-26, width: 60mm, caption: "Con FX premuto: tasti bianchi in basso, neri in alto."}
+      right:
+      - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:PLAY] per avviare il beat."
+          - hold: "[btn:FX]."
+          - press: "Tieni [w:7]: **tape stop**! Il brano rallenta e si ferma."
+  - fxkeys: true
+  - tip:
+      title: ANCHE I TASTI NERI
+      body: >-
+        Con [btn:FX] premuto, i tasti neri offrono altri 11 effetti. Prova [b:1] **kill low**
+        (toglie i bassi e poi li fa tornare!), [b:4] **rewind**, [b:8] **freeze**, [b:11] **fade out**.
+
+- title: Le manopole da DJ
+  lead: Tenendo premuto [btn:FX], le quattro manopole diventano controlli da DJ per tutto il brano.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: punch-26
+          marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
+      right:
+      - steps:
+        - hold: "[btn:FX] (oppure bloccalo: tieni premuto [btn:FX] e tocca [btn:HOME])."
+        - turn: >-
+            [knob:KNOB 1] **FILTER**. A sinistra il suono è ovattato, come sott'acqua;
+            a destra è sottile e metallico. Al centro è disattivato. Muovilo lentamente per creare tensione!
+        - turn: "[knob:KNOB 2] **DUST**. Fa suonare tutto come un vecchio disco impolverato."
+        - turn: "[knob:KNOB 3] **DUCK**. Le tracce synth pulsano insieme alla cassa. Molto techno."
+        - turn: "[knob:KNOB 4] **TRACK FILTER**. Come KNOB 1, ma solo sulla traccia selezionata."
+  - cols:
+      left:
+      - tip:
+          title: EFFETTI AL VOLO
+          body: >-
+            Tieni premuti [btn:FX] + [btn:OCT-]: finché li tieni, tutto si riempie di **riverbero**.
+            Con [btn:FX] + [btn:OCT+] ottieni un enorme **eco**. Prova sull'ultimo movimento prima del drop.
+      right:
+      - mission:
+          title: DJ
+          items:
+          - Muovi il filtro da sinistra al centro nell'arco di 4 battute.
+          - Fai un tape stop alla fine di una battuta.
+          - Togli i bassi, poi falli tornare sul primo movimento.
+
+- title: Eco e riverbero
+  lead: "Il riverbero dà l'impressione che il suono sia in una grande stanza. L'eco (delay) lo ripete: ehi… ehi… ehi…"
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      right:
+      - steps:
+        - turn: "Con [knob:ALGORITHM] scegli una traccia synth (1, 2 o 3)."
+        - tap: "[btn:FX]. Si apre la pagina FX."
+        - turn: "[knob:KNOB 3] **DLY**: più eco."
+        - turn: "[knob:KNOB 4] **REV**: più riverbero."
+      - p: "[knob:KNOB 1] DST aggiunge **distorsione**. [knob:KNOB 2] CHO aggiunge chorus, che rende il suono più ampio e brillante."
+  - tip:
+      title: ALTRE PAGINE FX
+      body: >-
+        Tocca più volte [btn:FX] per scorrere altre pagine: **FILTER**, **SLICER** (taglia il suono
+        creando ritmi), **INSERT** (fuzz, crush, phaser…) e le impostazioni di eco e riverbero.
+        Gira [knob:SELECT] per tornare alla pagina precedente.
+  - oops:
+      title: LA BATTERIA È DIVERSA
+      body: >-
+        Il riverbero della batteria si trova nella sua griglia: sulla traccia 4, tocca [btn:SEQ]
+        fino alla pagina del **kit**. [knob:KNOB 3] regola il riverbero della batteria.
+
+- title: Il mixer e il DROP
+  lead: >-
+    Tieni premuto [btn:GLO] per aprire il **mixer**. DJ e producer mettono e tolgono il mute
+    alle tracce per creare sorprese.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: mix-layer, width: 60mm, caption: "Il layer MIX: la prima riga controlla i mute, la seconda i solo."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:GLO] + [w:1]–[w:4]", "**Mute** delle tracce 1–4"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** delle tracce 1–4 (suona solo quella scelta)"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Volume** delle tracce 1–4"]
+          - ["[btn:GLO] + [w:9]", "**Fill** di batteria"]
+          - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
+  - h3: Come creare un DROP
+  - steps:
+    - hold: "Tieni premuto [btn:GLO] e metti in mute la batteria ([w:4]) e il basso ([w:1]). Restano solo gli accordi o la melodia."
+    - hold: "Tieni premuto [btn:FX] e gira lentamente [knob:KNOB 1] verso destra per qualche battuta. La tensione sale…"
+    - hold: "Sull'ultimo movimento: [btn:FX] + [btn:OCT-] per una spruzzata di riverbero."
+    - press: "Proprio sul **1**: riporta il filtro al centro e togli il mute a batteria e basso. **DROP!**"
+  - mission:
+      title: Via col drop
+      items:
+      - Crea un drop con il tuo beat techno o dubstep.
+      - Fallo sentire a qualcuno e guarda che faccia fa.

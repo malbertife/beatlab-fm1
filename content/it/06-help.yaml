@@ -1,0 +1,142 @@
+part: 6
+pages:
+
+- title: AIUTO! Risolvi i problemi
+  lead: Succede qualcosa di strano? Cerca qui.
+  blocks:
+  - table:
+      style: help
+      rows:
+      - ["Mi sono perso in una schermata", "Tocca [btn:HOME] per tornare alla schermata TRACKS. Funziona sempre."]
+      - ["Non si sente niente", "Alza [knob:MASTER]. Tieni premuto [btn:GLO] e controlla che nessuna traccia sia in mute (il riquadro MUTE di una traccia silenziata è grigio scuro: premi il suo tasto per illuminarlo). Hai collegato le cuffie?"]
+      - ["I tasti fanno cose strane e un pulsante lampeggia", "Un layer è bloccato. Tocca [btn:HOME] per sbloccarlo."]
+      - ["I tasti neri non suonano", "Sono attivi gli accordi o i tasti magici. Tieni premuto [btn:SEL]: porta [knob:KNOB 1] su [scr:OFF] e [knob:KNOB 3] su [scr:OFF]. (Oppure li avevi impostati così di proposito: allora va bene!)"]
+      - ["Un tasto suona un intero accordo", "La modalità accordi è attiva: tieni premuto [btn:SEL] e porta [knob:KNOB 1] su [scr:OFF]. Oppure è un suono STAB."]
+      - ["Ho registrato qualcosa di terribile", "[btn:EDIT] + [btn:OCT-] annulla l'ultima operazione. Oppure tieni premuto [btn:REC] per 2 secondi per cancellare la traccia."]
+      - ["Sta registrando e non voglio", "La luce REC è accesa. Tocca [btn:REC] per fermare la registrazione."]
+      - ["Le mie note si sono spostate un po' dopo la registrazione", "È normale. L'FM-1 le allinea al ritmo per farle suonare a tempo."]
+      - ["Un suono che ho modificato ora è orribile", "Gira [knob:PRESETS] di uno scatto e poi torna indietro. Il suono viene ricaricato."]
+      - ["Lo schermo mostra [scr:STOP THE SONG FIRST]", "Premi [btn:PLAY] per fermare la riproduzione, poi riprova."]
+      - ["Lo schermo mostra [scr:EMPTY SECTION: REC]", "Non c'è nulla di salvato in quella sezione. Prima salvaci un loop ([btn:SAVE] + [w:5]–[w:8])."]
+      - ["Lo schermo mostra [scr:AGAIN: ...]", "Ti sta chiedendo conferma. Gira la manopola di un altro scatto per confermare, oppure lasciala stare per annullare."]
+      - ["L'FM-1 non si accende", "Caricalo con il cavo USB-C."]
+      - ["Pulsanti o manopole fanno la cosa sbagliata", "Chiedi aiuto a un adulto e mostragli la prossima pagina."]
+
+- title: Per gli adulti
+  lead: >-
+    Alcune informazioni utili ai genitori. Il riferimento completo è la guida SLOOP su GitHub
+    (isod89/sloop-fm1, GUIDE.md).
+  blocks:
+  - cols:
+      left:
+      - h3: Backup e più brani
+      - p: >-
+          L'FM-1 contiene un solo brano (sezioni A–D). Per conservarne altri, aprite l'editor web
+          in Chrome o Edge su un computer, collegate l'FM-1 via USB-C (con un cavo dati, senza hub)
+          e premete **Connect**:
+      - url: isod89.github.io/sloop-fm1/webapp/editor/
+      - p: >-
+          **Song & sections** → Backup → **Save a backup** salva tutto in un file.
+          **Restore from a file** ripristina un file (fermate prima la riproduzione).
+          Salvate un backup prima di ogni aggiornamento del firmware.
+      - h3: Registrare i brani
+      - p: >-
+          Via USB, l'FM-1 appare come ingresso audio chiamato **Felucca**. Registratelo con
+          GarageBand, Audacity o un programma simile. Tenete MASTER abbastanza alto oppure
+          impostate HOME menu (tenete premuto HOME) → AUDIO → USB AUDIO su FULL.
+      - h3: Versione
+      - p: Tenete premuto HOME → SYSTEM → ABOUT. Questo libro è stato scritto per SLOOP 2.8.5.
+      right:
+      - h3: Ripristino
+      - table:
+          rows:
+          - ["Pulsanti o manopole non funzionano bene", "Tenete premuti OCT− e OCT+ durante l'accensione per calibrare l'hardware. Oppure HOME menu → SYSTEM → HARDWARE CALIBRATION."]
+          - ["SLOOP non si avvia", "Tenete premuto OCT− durante l'accensione (USB RESCUE), poi reinstallate da isod89.github.io/sloop-fm1"]
+          - ["Installazione interrotta", "Premete di nuovo INSTALL nella pagina dell'installatore."]
+          - ["«UPDATE MODE» accidentale", "Si avvia tenendo premuti OCT− e OCT+ per 5 s a riproduzione ferma. Lasciateli durante il conto alla rovescia per annullare."]
+      - h3: Impostazioni utili (tenete premuto HOME)
+      - p: >-
+          **SCREEN → COLOR** cambia la palette dello schermo. **LIGHTS** regola le luci dei tasti.
+          **AUDIO → SPEAKER LOWCUT** evita che l'altoparlante distorca sui bassi molto forti.
+      - h3: Tornare al firmware originale
+      - p: >-
+          Usate il programma M-UPGRADE di M-VAVE con il firmware ufficiale dell'FM-1.
+          I dettagli sono nella sezione 25 della guida SLOOP.
+  - note: >-
+      SLOOP è un firmware libero e open source di isod89, basato su Felucca di Leo Kuroshita /
+      Hügelton Instruments. M-VAVE e FM-1 sono marchi dei rispettivi proprietari.
+      Le immagini delle schermate provengono dal progetto SLOOP.
+
+- title: Promemoria
+  blocks:
+  - cols:
+      left:
+      - h3: Pulsanti da soli
+      - table:
+          style: cs
+          rows:
+          - ["[btn:PLAY]", "avvia / ferma"]
+          - ["[btn:REC]", "registra subito / ferma registrazione"]
+          - ["tieni [btn:REC] per 2 s", "cancella questa traccia"]
+          - ["[btn:HOME]", "torna a TRACKS"]
+          - ["[btn:OCT-] [btn:OCT+]", "ottava giù / su (insieme: centro)"]
+          - ["[btn:SEQ] sulla batteria", "griglia del beat (poi kit, suono)"]
+          - ["[btn:SAVE] su TRACKS", "schermata SONG"]
+      - h3: Manopole
+      - table:
+          style: cs
+          rows:
+          - ["[knob:ALGORITHM]", "scegli traccia 1–4"]
+          - ["[knob:PRESETS]", "suono / kit di batteria"]
+          - ["[knob:SELECT]", "tempo (su TRACKS)"]
+          - ["[knob:MASTER]", "volume"]
+          - ["[knob:KNOB 1] su TRACKS", "swing"]
+          - ["[knob:KNOB 2] su TRACKS", "volume della traccia"]
+      - h3: Correggi
+      - table:
+          style: cs
+          rows:
+          - ["[btn:EDIT] + [btn:OCT-]", "annulla"]
+          - ["[btn:EDIT] + [btn:OCT+]", "ripeti"]
+          - ["[btn:EDIT] + tasto", "cancella quella percussione / nota"]
+          - ["pagine SAVE → TOOLS → NEW", "nuovo loop vuoto"]
+      right:
+      - h3: Tieni premuto + …
+      - table:
+          style: cs
+          rows:
+          - ["[btn:FX] + tasto", "effetto istantaneo"]
+          - ["[btn:FX] + [knob:KNOB 1]", "filtro DJ"]
+          - ["[btn:FX] + [knob:KNOB 3]", "duck / pump"]
+          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "riverbero / eco al volo"]
+          - ["[btn:ARP] + tasto", "rullo / ripetizione della nota"]
+          - ["[btn:SEQ] + tasto", "attiva / disattiva un passo"]
+          - ["[btn:SEQ] + [knob:KNOB 2]", "durata dei passi (DIV)"]
+          - ["[btn:SEQ] + [knob:KNOB 4]", "numero di passi"]
+          - ["[btn:SEL] + tasto", "tonalità del brano"]
+          - ["[btn:SEL] + [knob:KNOB 1]", "accordi"]
+          - ["[btn:SEL] + [knob:KNOB 2]", "scala"]
+          - ["[btn:SEL] + [knob:KNOB 3]", "tasti magici (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:4]", "mute"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
+          - ["[btn:GLO] + [w:9]", "fill"]
+          - ["[btn:GLO] + [w:16]", "tap tempo"]
+          - ["[btn:SAVE] + [w:1]–[w:4]", "riproduci sezione A–D"]
+          - ["[btn:SAVE] + [w:5]–[w:8]", "salva sezione A–D"]
+          - ["[btn:SAVE] + [w:13]", "modalità loop ↔ song"]
+          - ["[btn:SAVE] + [w:14]", "registra l'ordine del brano"]
+          - ["qualsiasi layer + [btn:HOME]", "blocca il layer aperto"]
+
+- title: "Promemoria: i tasti"
+  blocks:
+  - h3: Suoni di batteria (traccia 4)
+  - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
+  - note: Le scritte sopra i tasti neri indicano quale percussione selezionano nella griglia del beat.
+  - h3: Effetti istantanei (tieni premuto FX)
+  - fxkeys: true
+  - h3: Tempi
+  - tempos: [[Hip hop, 85–95], [House, 120–126], [Techno, 125–135], [Dubstep, "140"], [Trap, "140"], [Drum & bass, 170–176]]
+  - h3: Tasti magici (tonalità C, MIN, WHITE)
+  - p: >-
+      [w:5] e [w:12] = toniche. Accordi: [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
+      [w:9] Gm · [w:10] A♭ · [w:11] B♭
